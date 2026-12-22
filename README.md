@@ -96,6 +96,11 @@ Objetivo: [tirar uma ideia do papel].
 <img width="1047" height="596" alt="image" src="https://github.com/user-attachments/assets/c572ee23-a5dc-4079-ab9d-9bcc7e4cbfa0" />
 <img width="970" height="710" alt="image" src="https://github.com/user-attachments/assets/684a3c47-65a6-4d17-9186-3cf55499b262" />
 
+### Extra: próximos passos para um projeto pessoal:
+<img width="1002" height="515" alt="image" src="https://github.com/user-attachments/assets/9c5d59ea-0cbc-47cc-b70f-44be3bcd232f" />
+<img width="983" height="492" alt="image" src="https://github.com/user-attachments/assets/af8bc66c-3935-4fe0-a748-0cc52439ec4e" />
+<img width="985" height="512" alt="image" src="https://github.com/user-attachments/assets/5bdcee83-30cc-403c-b241-7178e140c253" />
+
 
 ### Como foi para você
 
