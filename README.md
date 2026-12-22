@@ -99,4 +99,4 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Como foi para você
 
-Foi uma experiência agradável. A forma como o agente responde é coerente e parece fazer sentido do ponto de vista didático.
+Foi uma experiência agradável. A forma como o agente responde é coerente e parece fazer sentido do ponto de vista didático. Espero um dia também poder contriuir para o desenvolvimento de skills.
